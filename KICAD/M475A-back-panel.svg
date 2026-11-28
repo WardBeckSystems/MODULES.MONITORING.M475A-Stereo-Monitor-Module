@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2428 1147" font-family="Overpass Mono, Consolas, ui-monospace, monospace">
+<title>M475A Stereo Monitor Module: back panel, rear view of the connectors</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="221.2" y="469.5" font-size="22.0" dominant-baseline="middle" text-anchor="middle" fill="#1F1E1C" font-weight="700">J1 · rear view</text>
+<rect x="151.2" y="519.5" width="140.0" height="99.2" fill="#E9E4D4" stroke="#6D6A63" stroke-width="3.00"/>
+<rect x="161.2" y="555.1" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="188.2" y="569.1" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">1</text>
+<text x="149.2" y="569.1" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#999999">?</text>
+<rect x="227.2" y="555.1" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="254.2" y="569.1" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">A</text>
+<text x="673.6" y="469.5" font-size="22.0" dominant-baseline="middle" text-anchor="middle" fill="#1F1E1C" font-weight="700">J2 · rear view</text>
+<rect x="603.6" y="519.5" width="140.0" height="99.2" fill="#E9E4D4" stroke="#6D6A63" stroke-width="3.00"/>
+<rect x="613.6" y="555.1" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="640.6" y="569.1" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">1</text>
+<text x="601.6" y="569.1" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#999999">?</text>
+<rect x="679.6" y="555.1" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="706.6" y="569.1" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">A</text>
+<text x="1126.0" y="469.5" font-size="22.0" dominant-baseline="middle" text-anchor="middle" fill="#1F1E1C" font-weight="700">P1 · rear view</text>
+<rect x="1056.0" y="519.5" width="140.0" height="99.2" fill="#E9E4D4" stroke="#6D6A63" stroke-width="3.00"/>
+<rect x="1066.0" y="555.1" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="1093.0" y="569.1" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">1</text>
+<text x="1054.0" y="569.1" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#999999">?</text>
+<rect x="1132.0" y="555.1" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="1159.0" y="569.1" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">A</text>
+<text x="1578.4" y="469.5" font-size="22.0" dominant-baseline="middle" text-anchor="middle" fill="#1F1E1C" font-weight="700">P2 · rear view</text>
+<rect x="1508.4" y="519.5" width="140.0" height="99.2" fill="#E9E4D4" stroke="#6D6A63" stroke-width="3.00"/>
+<rect x="1518.4" y="555.1" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="1545.4" y="569.1" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">1</text>
+<text x="1506.4" y="569.1" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#999999">?</text>
+<rect x="1584.4" y="555.1" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="1611.4" y="569.1" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">A</text>
+<text x="2143.0" y="53.8" font-size="22.0" dominant-baseline="middle" text-anchor="middle" fill="#1F1E1C" font-weight="700">Connector · rear view</text>
+<rect x="2073.0" y="103.8" width="140.0" height="930.8" fill="#E9E4D4" stroke="#6D6A63" stroke-width="3.00"/>
+<rect x="2083.0" y="971.0" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="2110.0" y="985.0" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">22</text>
+<rect x="2149.0" y="971.0" width="54.0" height="28.0" fill="#7A4E2A" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="2176.0" y="985.0" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">Z</text>
+<text x="2215.0" y="985.0" font-size="17.0" dominant-baseline="middle" text-anchor="start" fill="#7A4E2A">MUTE-CO-N-T-...OL</text>
+<rect x="40.0" y="1082.5" width="24.0" height="24.0" fill="#2E6B34" stroke="none" stroke-width="0.00"/>
+<text x="74.0" y="1094.5" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">input</text>
+<rect x="280.0" y="1082.5" width="24.0" height="24.0" fill="#1F5F8B" stroke="none" stroke-width="0.00"/>
+<text x="314.0" y="1094.5" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">output</text>
+<rect x="520.0" y="1082.5" width="24.0" height="24.0" fill="#A52A22" stroke="none" stroke-width="0.00"/>
+<text x="554.0" y="1094.5" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">power</text>
+<rect x="760.0" y="1082.5" width="24.0" height="24.0" fill="#333333" stroke="none" stroke-width="0.00"/>
+<text x="794.0" y="1094.5" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">ground / shield</text>
+<rect x="1000.0" y="1082.5" width="24.0" height="24.0" fill="#7A4E2A" stroke="none" stroke-width="0.00"/>
+<text x="1034.0" y="1094.5" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">control</text>
+<rect x="1240.0" y="1082.5" width="24.0" height="24.0" fill="#555555" stroke="none" stroke-width="0.00"/>
+<text x="1274.0" y="1094.5" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">other</text>
+</svg>
