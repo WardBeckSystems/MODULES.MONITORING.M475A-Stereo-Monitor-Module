@@ -10,7 +10,7 @@
  "straps": [],
  "power": [],
  "sources": [
-  "Engineering/RTO-144/M475A/M475A.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/MONITORING/MODULES.MONITORING.M475A-Stereo-Monitor-Module/PINOUTS/M475A.rto144.json",
   "Modules/MONITORING/M475A/MANUALS/1986 - M475A - Stereo Monitor Module (2).pdf",
   "Modules/MONITORING/M475A/MECHANICAL/1986 - M475A - 475-04-004.jpg",
   "Modules/MONITORING/M475A/SCHEMATICS/1986 - M475A - [DWG 14-140-06-001] - DUAL BOOSTER AMPLIFIER COMPONENT LAYOUT.jpg",
@@ -59,6 +59,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/IO/M475A.pins.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/MONITORING/MODULES.MONITORING.M475A-Stereo-Monitor-Module/PINOUTS/M475A.pins.json"
  }
 }

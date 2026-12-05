@@ -9,7 +9,7 @@
     (property "Manufacturer" "Ward-Beck Systems Ltd." (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (property "Category" "MONITORING" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (property "Connector" "RTO-144" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
-    (property "Synthesized" "synthesized by tools/symbol_synth.py (WBSps.ca) from this repository's RTO.json (tools/symbol_synth.py in WBSps.ca from Engineering/IO/M475A.pins.json)" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Synthesized" "synthesized by tools/symbol_synth.py (WBSps.ca) from this repository's RTO.json (tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/MONITORING/MODULES.MONITORING.M475A-Stereo-Monitor-Module/PINOUTS/M475A.pins.json)" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (symbol "M475A_0_1"
       (rectangle (start -15.24 10.16) (end 15.24 -10.16) (stroke (width 0.254) (type default) (color 30 110 110 1)) (fill (type color) (color 224 243 243 1)))
     )
