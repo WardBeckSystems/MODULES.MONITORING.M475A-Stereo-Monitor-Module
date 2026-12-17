@@ -15,6 +15,8 @@ Ward-Beck Systems M475A, 1986|19. Wiki page: [M475A on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [4 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [11 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1986 - M475A - P004 - 1-1.jpg](MANUALS/1986%20-%20M475A%20-%20P004%20-%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
